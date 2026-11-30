@@ -49,7 +49,8 @@ def run_experiments(
     MIN_PRECISION = float(
         CONFIG.get("min_validation_precision", 0.60)
     )
-
+    # refer to the models.py and  add multiple model names if u want , 
+    # the reason why i have given only one is for debuggin the pipeline coz ik XGBoost is faster than random forest and it was the champion model on the previous trials
     model_names = CONFIG.get("models", ["XGBoost"])
     trials_per_model = int(
         CONFIG.get("trials_per_model", 40)
