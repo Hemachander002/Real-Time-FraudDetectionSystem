@@ -1,0 +1,20 @@
+{
+  "data_url": "https://drive.google.com/file/d/1N4BU-v-Ta-T3yb5TVdykdJOcIdAkeW9i/view?usp=sharing",
+  "target_column": "isFraud",
+  "drop_columns": ["step", "tx_id","nameOrig","nameDest","isFlaggedFraud"],
+  "required_columns": ["tx_id","type","amount",
+  "oldbalanceOrg","newbalanceOrig",
+  "oldbalanceDest","newbalanceDest","isFraud"],
+  "model_output_path": "artifacts/best_model.joblib",
+  "mlflow_tracking_uri": "file:./mlruns",
+  "experiment_name": "Fraud_Detection_Training",
+  "registered_model_name": "FraudDetectionBestModel",
+  "test_size": 0.10,
+  "validation_size": 0.10,
+  "random_state": 42,
+  "trials_per_model": 20,
+  "scoring_metric": "recall",
+  "min_validation_recall": 0.85,
+  "min_validation_precision": 0.50,
+  "preprocessed_data_output_path": "artifacts/preprocessed_data.csv"
+}
